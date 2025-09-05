@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>My Portfolio</title>
+
+</head>
+
+<body>
+    <!-- Header with navigation -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">My Portfolio</div>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <button class="hamburger" aria-label="Toggle navigation">☰</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <h1>Hello, I'm Alex Johnson</h1>
+            <p>A passionate front-end developer with expertise in creating responsive and accessible web applications.
+            </p>
+            <a href="#projects" class="btn">View My Work</a>
+        </div>
+    </section>
+
+    <!-- About section -->
+    <section id="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Hello! I'm a web developer with over 5 years of experience building user-friendly websites and
+                        applications. I specialize in HTML, CSS, and JavaScript, and I'm passionate about creating
+                        inclusive web experiences that work for everyone.</p>
+                    <p>When I'm not coding, you can find me hiking, reading about new technologies, or experimenting
+                        with new recipes in the kitchen.</p>
+                </div>
+                <div class="about-image">
+                    <img src="https://placehold.co/400x400/3498db/ffffff?text=Alex+Johnson"
+                        alt="Portrait of Alex Johnson, a web developer">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects section -->
+    <section id="projects">
+        <div class="container">
+            <h2>My Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://placehold.co/600x400/3498db/ffffff?text=E-Commerce+Site"
+                            alt="Screenshot of E-Commerce website project">
+                    </div>
+                    <div class="project-info">
+                        <h3>E-Commerce Website</h3>
+                        <p>A fully responsive online store with product filtering and cart functionality.</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://placehold.co/600x400/3498db/ffffff?text=Travel+Blog"
+                            alt="Screenshot of Travel blog website project">
+                    </div>
+                    <div class="project-info">
+                        <h3>Travel Blog</h3>
+                        <p>A interactive blog with location-based content and user engagement features.</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://placehold.co/600x400/3498db/ffffff?text=Task+Manager"
+                            alt="Screenshot of Task management application project">
+                    </div>
+                    <div class="project-info">
+                        <h3>Task Manager App</h3>
+                        <p>A productivity application with drag-and-drop functionality and progress tracking.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills section -->
+    <section id="skills">
+        <div class="container">
+            <h2>My Skills</h2>
+            <div class="skills-container">
+                <div class="skill">
+                    <div aria-hidden="true">💻</div>
+                    <h3>Front-end Development</h3>
+                    <p>HTML, CSS, JavaScript, React</p>
+                </div>
+                <div class="skill">
+                    <div aria-hidden="true">📱</div>
+                    <h3>Responsive Design</h3>
+                    <p>Creating layouts that work on all devices</p>
+                </div>
+                <div class="skill">
+                    <div aria-hidden="true">♿</div>
+                    <h3>Web Accessibility</h3>
+                    <p>Building inclusive web experiences</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact section -->
+    <section id="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required aria-required="true">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required aria-required="true">
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" required aria-required="true"></textarea>
+                </div>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="social-links">
+                <a href="#" aria-label="LinkedIn profile"><span aria-hidden="true">🔗</span></a>
+                <a href="#" aria-label="GitHub profile"><span aria-hidden="true">🐙</span></a>
+                <a href="#" aria-label="Twitter profile"><span aria-hidden="true">🐦</span></a>
+            </div>
+            <p>&copy; 2023 Alex Johnson. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Dark mode toggle button -->
+    <button class="mode-toggle" aria-label="Toggle dark mode">🌙</button>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
